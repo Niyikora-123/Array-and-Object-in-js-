@@ -1,6 +1,6 @@
-let person = {name:"Mignone", age:26, country: "Rwanda"}
+let person = {name:"Mignone", age:20, country: "Rwanda"}
 person.hobby= "Dancing"//adding
-person.age = 20;//update
+person.age = 26;//update
 delete person.country; // delete
 
 console.log(person.hobby);
